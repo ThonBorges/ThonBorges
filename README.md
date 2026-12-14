@@ -10,7 +10,6 @@ With over 5 years of experience in IT support and enterprise software implementa
 
 - ☁️ **AWS Certified Cloud Practitioner (CLF-C02)**
 - 🤖 **AWS Certified AI Practitioner (AIF-C01)**
-- 🐧 **LPI Linux Essentials**
 - 🎯 *Next goal: AWS Certified Solutions Architect – Associate (SAA-C03)*
 
 ---
